@@ -1,0 +1,1 @@
+INSERT INTO active_login (user_id) VALUES (?)

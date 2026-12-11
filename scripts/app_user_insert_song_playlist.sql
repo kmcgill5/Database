@@ -1,0 +1,1 @@
+INSERT INTO playlist_contains VALUES (?, ?);
